@@ -1,0 +1,91 @@
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input--full {
+  width: 100%;
+}
+
+.input__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: darkgray;
+}
+
+.input__field {
+  display: flex;
+  align-items: center;
+  border: 1px solid lightgray;
+  border-radius: 6px;
+  background: white;
+}
+
+.input__field:focus-within {
+  border-color: blue;
+  box-shadow: 0 0 0 2px lightblue;
+}
+
+.input__field--error {
+  border-color: red;
+}
+
+.input__field--error:focus-within {
+  border-color: red;
+  box-shadow: 0 0 0 2px lightcoral;
+}
+
+.input__field--disabled {
+  background: lightgray;
+  cursor: not-allowed;
+}
+
+.input__control {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: black;
+  background: transparent;
+}
+
+.input__control::placeholder {
+  color: gray;
+}
+
+.input__control:disabled {
+  cursor: not-allowed;
+  color: gray;
+}
+
+.input__actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding-right: 8px;
+}
+
+.input__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: none;
+  color: gray;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.input__button:hover {
+  background: lightgray;
+  color: darkgray;
+}
+
+.input__error {
+  font-size: 12px;
+  color: red;
+}
